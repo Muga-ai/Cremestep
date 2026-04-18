@@ -90,7 +90,9 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+<div className="bg-red-500 text-white p-10 text-center text-3xl font-bold">
+  ✅ Tailwind is working if you see this red box!
+</div>
       {/* FEATURES */}
       <section className="grid grid-cols-1 sm:grid-cols-3 gap-6 px-4 sm:px-6 py-12 sm:py-16 text-center">
         <div>
